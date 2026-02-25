@@ -1,0 +1,42 @@
+# Maven build output (all locally generated files)
+target/
+*.jar
+*.war
+*.ear
+*.class
+
+# Maven specific
+dependency-reduced-pom.xml
+.mvn/
+mvnw
+mvnw.cmd
+
+# IDE files
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+.settings/
+.classpath
+.project
+.metadata/
+bin/
+
+# Runtime generated
+workflow-states/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+*.bak
+*.orig
